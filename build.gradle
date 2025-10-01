@@ -1,0 +1,23 @@
+plugins {
+    id 'java'
+}
+
+group = 'ru.vyarus.app'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation platform('io.dropwizard:dropwizard-bom:5.0.0')
+    implementation 'io.dropwizard:dropwizard-core'
+
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testImplementation 'io.dropwizard:dropwizard-testing'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+test {
+    useJUnitPlatform()
+}
